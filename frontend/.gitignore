@@ -1,0 +1,13 @@
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build / IDE
+dist/
+frontend/dist/
+.vscode/
+.DS_Store
+
+# Env
+.env
+.env.local
